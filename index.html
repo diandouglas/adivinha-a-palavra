@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adivinha a Palavra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Adivinha a Palavra</h1>
+    <button id="stats-btn" title="Estatísticas" aria-label="Estatísticas">📊</button>
+  </header>
+
+  <div id="message" class="message"></div>
+
+  <main>
+    <div id="board" class="board"></div>
+  </main>
+
+  <div id="keyboard" class="keyboard"></div>
+
+  <div id="stats-modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-stats" class="close-btn">✕</button>
+      <h2>Estatísticas</h2>
+      <div class="stats-grid">
+        <div class="stat"><span id="stat-played">0</span><label>Jogadas</label></div>
+        <div class="stat"><span id="stat-winrate">0%</span><label>Vitórias</label></div>
+        <div class="stat"><span id="stat-streak">0</span><label>Sequência</label></div>
+        <div class="stat"><span id="stat-best">0</span><label>Melhor seq.</label></div>
+      </div>
+      <button id="play-again-btn" class="hidden">Jogar novamente</button>
+    </div>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
