@@ -240,7 +240,6 @@ function newGame() {
   buildBoard();
   buildKeyboard();
   closeStats();
-  console.log("Resposta (debug):", answer);
 }
 
 document.addEventListener("keydown", (e) => {
